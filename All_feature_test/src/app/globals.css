@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors from design */
+  --color-primary: #1e6d1e;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #5fad56;
+  --color-on-primary-container: #003d05;
+  
+  --color-secondary: #486642;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #c6e9bb;
+  --color-on-secondary-container: #4c6a46;
+  
+  --color-tertiary: #9e3a69;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #e876a7;
+  --color-on-tertiary-container: #66093c;
+  
+  --color-background: #fbf9f8;
+  --color-on-background: #1b1c1c;
+  
+  --color-surface: #fbf9f8;
+  --color-on-surface: #1b1c1c;
+  --color-surface-variant: #e4e2e2;
+  --color-on-surface-variant: #40493d;
+  
+  --color-outline: #707a6b;
+  --color-outline-variant: #c0cab9;
+  
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  
+  --color-primary-fixed: #a4f696;
+  --color-on-primary-fixed: #002202;
+  --color-primary-fixed-dim: #89da7d;
+  --color-on-primary-fixed-variant: #005309;
+  
+  --color-secondary-fixed: #c9ecbe;
+  --color-on-secondary-fixed: #052105;
+  --color-secondary-fixed-dim: #aed0a3;
+  --color-on-secondary-fixed-variant: #314e2c;
+  
+  --color-tertiary-fixed: #ffd9e5;
+  --color-on-tertiary-fixed: #3e0022;
+  --color-tertiary-fixed-dim: #ffb0ce;
+  --color-on-tertiary-fixed-variant: #7f2150;
+  
+  --color-surface-dim: #dbdad9;
+  --color-surface-bright: #fbf9f8;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f3f3;
+  --color-surface-container: #efeded;
+  --color-surface-container-high: #e9e8e7;
+  --color-surface-container-highest: #e4e2e2;
+  
+  --color-inverse-surface: #303031;
+  --color-inverse-on-surface: #f2f0f0;
+  --color-inverse-primary: #89da7d;
+
+  /* Typography */
+  --font-headline: var(--font-public-sans), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+  --font-label: var(--font-inter), sans-serif;
+
+  /* Border Radius */
+  --radius-DEFAULT: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+}
+
+:root {
+  --background: #fbf9f8;
+  --foreground: #1b1c1c;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headline);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  line-height: 1;
+}
